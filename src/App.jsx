@@ -78,7 +78,7 @@ const App = () => {
                       <ul className="space-y-2 md:space-y-3 text-gray-300 font-light text-base md:text-lg">
                         <li>Organised by The Programming Club IIITDMJ</li>
                         <li>20+ Partners</li>
-                        <li>2400+ Registered Participants</li>
+                        <li>5000+ Registered Participants</li>
                         <li>110+ Projects</li>
                         <li>100+ Volunteers</li>
                       </ul>
@@ -138,8 +138,8 @@ const App = () => {
                         </li>
                         <li className="flex flex-col md:block">
                           <span className="text-gray-500 uppercase text-xs font-bold md:mr-2 block md:inline">Contact</span>
-                          <span className="block md:inline">Uttara Kamat (+91 9869261132)</span>
-                          <span className="block md:inline md:ml-2">Akshay Behl (+91 9319674300)</span>
+                          <span className="block md:inline">Sarthak Yeole (+91 9309079661)</span>
+                          <span className="block md:inline md:ml-2">Hemang Mishra (+91 7235972575)</span>
                         </li>
                         <li className="flex flex-col md:block">
                           <span className="text-gray-500 uppercase text-xs font-bold md:mr-2 block md:inline">Email</span>
